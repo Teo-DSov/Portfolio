@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    cursor: url("../cursor/arrow.png"), auto;
+    a{
+        cursor: url("../cursor/door-link.png"), auto;
+    }
+    background-color: black;
+
+    animation: slideIn 0.3s ease-in-out;
+
+}
+@keyframes slideIn {
+from {
+    transform: translateX(-100px);
+    opacity: 0;
+}
+to {
+    transform: translateX(0);
+    opacity: 1;
+}
+}
+
+
+#navbar{
+    position: absolute;
+    margin-top: 10px;
+    padding: 0px 20px;
+    height: 3vh;
+    width: 90vw;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: black;
+    border: 1px white solid;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    #navright, #navleft{
+        color: white;
+
+        a{
+            text-decoration: none;
+            color: #9b9b9b;
+        }
+    }
+}
+
+#edu{
+    background-image: url("../img/1.jpg");
+
+}
+#skill{
+    background-image: url("../img/2.jpg");
+
+}
+#project{
+    background-image: url("../img/3.jpg");
+
+}
+#jobint{
+    background-image: url("../img/4.jpg");
+
+}
+#goal{
+    background-image: url("../img/5.jpg");
+
+}
+#source{
+    background-image: url("../img/6.jpg");
+
+}
+
+#edu, #skill, #project, #jobint, #goal, #source{
+    background-size: cover;
+    background-position: center;
+    background-repeat:  no-repeat;
+    width: 100vw;
+    height: 100vh;
+
+}
+
+
+.centre{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 40px;
+    align-items: center;
+
+    padding: 100px;
+
+    .hash{
+        padding-top: 10px;
+        height: 36vh;
+        width: 50vw;
+        background-color: rgba(0, 0, 0, 0.9);
+        box-shadow: 0px 10px 20px rgba(160,200,200,0.7);
+        border: 1px grey solid;
+
+
+        .head{
+            color: white;
+            font-size: 40px;
+            font-weight: 900;
+            border: 2px #e6e68c solid;
+            display: inline;
+            padding: 20px;
+            margin: 20px;
+        }
+        .location{
+            font-size: 20px;
+            color: #e6e68c;
+            text-align: right;
+            margin: 10px;
+
+        }
+        .content{
+
+            padding-top: 50px;
+
+            padding-left: 100px;
+            font-size: 22px;
+            color: #ffe188;
+            font-weight: 300;
+            ul{
+                list-style-type: square;
+                a{
+                    text-decoration: none;
+                    color: #e6e68c;
+                }
+            }
+
+        }
+    }
+}
+
